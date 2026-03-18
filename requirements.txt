@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+ultralytics
+deep_sort_realtime
+tensorflow
+plotly
+pandas
+requests
+opencv-python
+scikit-learn

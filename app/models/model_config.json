@@ -1,0 +1,13 @@
+{
+  "threshold": 0.03582094609737396,
+  "seq_len": 30,
+  "features": [
+    "count",
+    "density",
+    "avg_velocity",
+    "max_velocity",
+    "vel_std"
+  ],
+  "model_path": "/kaggle/working/models/lstm_best.h5",
+  "scaler_path": "/kaggle/working/models/scaler.pkl"
+}
